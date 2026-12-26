@@ -3,11 +3,7 @@
 <p align="center"><b>A leaderless drone swarm that inspects a wind turbine, and finishes the job even when it loses a drone.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?logo=ros&logoColor=white" alt="ROS 2 Humble">
-  <img src="https://img.shields.io/badge/Gazebo-simulation-F58113" alt="Gazebo">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/core-zero%20dependencies-2ea44f" alt="No dependencies in the core">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
+  
 </p>
 
 <p align="center"><img src="docs/media/mission.gif" width="720" alt="Five simulated drones scan a wind turbine; one goes silent and the others finish its work"></p>
