@@ -1,0 +1,91 @@
+[INFO] [1798259695.705603296] [inspect_drone0]: DONE tower ring 1 (z=1.5)
+[INFO] [1798259695.839753654] [inspect_drone2]: DONE tower ring 3 (z=4.5)
+[INFO] [1798259695.970530619] [inspect_drone1]: DONE tower ring 2 (z=3.0)
+[INFO] [1798259799.941234345] [inspect_drone2]: DONE tower ring 5 (z=7.5)
+[INFO] [1798259807.099962718] [inspect_drone0]: DONE tower ring 4 (z=6.0)
+[INFO] [1798259814.761189649] [inspect_drone1]: DONE tower ring 6 (z=9.0)
+[INFO] [1798259830.401216444] [inspect_drone2]: DONE blade 2 back pass
+[INFO] [1798259874.650622023] [inspect_drone0]: DONE blade 3 back pass
+[INFO] [1798259890.012132288] [inspect_drone1]: DONE blade 3 front pass
+[INFO] [1798259905.793756866] [inspect_drone2]: DONE blade 2 front pass
+[INFO] [1798259926.023583507] [inspect_drone1]: DONE blade 1 front pass
+[INFO] [1798259960.848504998] [inspect_drone0]: DONE tower ring 7 (z=10.5)
+[INFO] [1798259971.588345014] [inspect_drone2]: DONE blade 1 back pass
+[INFO] [1798259972.095434599] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 3.54 m
+[INFO] [1798259972.213324038] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 2.00 m
+[INFO] [1798259972.488645715] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 1.69 m
+[INFO] [1798259977.147947186] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 5.81 m
+[INFO] [1798259977.215108460] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 2.77 m
+[INFO] [1798259977.537224179] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 1.73 m
+[INFO] [1798259982.150098715] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 8.02 m
+[INFO] [1798259982.271240323] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 4.03 m
+[INFO] [1798259982.541827179] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.44 m
+[INFO] [1798259987.200344256] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.50 m
+[INFO] [1798259987.319069891] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 4.92 m
+[INFO] [1798259987.587742109] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.91 m
+[INFO] [1798259992.253196914] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.91 m
+[INFO] [1798259992.314063780] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 5.85 m
+[INFO] [1798259992.594262268] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 6.43 m
+[INFO] [1798259997.255031745] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798259997.360113115] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 6.79 m
+[INFO] [1798259997.637493915] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 6.65 m
+[INFO] [1798260002.307803655] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260002.360162634] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.18 m
+[INFO] [1798260002.647401755] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 5.69 m
+[INFO] [1798260007.348945100] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260007.361931898] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260007.689653258] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.80 m
+[INFO] [1798260012.396468237] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260012.414113653] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260012.698677472] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.07 m
+[INFO] [1798260017.398668574] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260017.462815086] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260017.738585415] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.57 m
+[INFO] [1798260022.451297504] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260022.512448418] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260022.740134075] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.57 m
+[INFO] [1798260027.495374643] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.91 m
+[INFO] [1798260027.561247359] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260027.787745254] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.13 m
+[INFO] [1798260032.498203869] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260032.561423836] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260032.792640276] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.36 m
+[INFO] [1798260037.547753910] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260037.615619917] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260037.841854009] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.64 m
+[INFO] [1798260042.552045464] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.91 m
+[INFO] [1798260042.618316299] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260042.839731211] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.34 m
+[INFO] [1798260047.623061532] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260047.632874849] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260047.891134698] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 3.45 m
+[INFO] [1798260052.646965102] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260052.660047057] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260052.938052659] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 4.42 m
+[INFO] [1798260105.895966980] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260105.916779468] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260105.944334036] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260110.898947782] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260110.912633702] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260110.997806443] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260115.903529846] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260115.910948244] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260116.044917909] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260120.947662076] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260120.980256007] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260121.090161180] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260125.997759087] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.91 m
+[INFO] [1798260126.010945440] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260126.144710050] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260131.045119525] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.90 m
+[INFO] [1798260131.061306706] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260131.188882362] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260136.048750833] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.91 m
+[INFO] [1798260136.059571853] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260136.190731974] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.16 m
+[INFO] [1798260141.062924180] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260141.097452882] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260141.239159378] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260146.112844938] [inspect_drone1]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
+[INFO] [1798260146.145216143] [inspect_drone0]: phase=DONE segments done 13/13 claim=None turbine clearance 9.89 m
+[INFO] [1798260146.238735648] [inspect_drone2]: phase=DONE segments done 13/13 claim=None turbine clearance 7.15 m
