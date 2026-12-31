@@ -50,7 +50,7 @@ class Turbine:
         # (sin, cos) of every blade angle: clearance() is the hot spot, so do the trigonometry once
         self._blade_sc = tuple((math.sin(math.radians(a)), math.cos(math.radians(a))) for a in self.blade_deg)
 
-    # ---- blade geometry --------------------------------------------------
+    # blade geometry 
     def blade_dir(self, b):
         a = math.radians(self.blade_deg[b])
         return (0.0, math.sin(a), math.cos(a))
@@ -68,7 +68,7 @@ class Turbine:
     def blade_r1(self):
         return self.hub_r + self.blade_len
 
-    # ---- clearance: distance from a point to the nearest turbine surface ---
+    # clearance: distance from a point to the nearest turbine surface 
     def clearance(self, p):
         x, y, z = p
         # tower: vertical cylinder from the ground to tower_h
@@ -122,7 +122,7 @@ class Turbine:
             best = self.clearance(pts[0])
         return best
 
-    # ---- inspection segments --------------------------------------------
+    # inspection segments 
     def segments(self):
         segs = []
         r_ring = self.tower_r + self.standoff
@@ -168,7 +168,7 @@ class Turbine:
                 out[b.id].add(a.id)
         return out
 
-    # ---- safe transit ------------------------------------------------------
+    # safe transit 
     def _gates(self, p, side=None):
         """Points on the transit circle, at p's height, that p can be left to / entered from in a
         straight line: in front of the rotor, behind it, and radially outward. With `side` ('front' /
