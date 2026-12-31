@@ -113,7 +113,7 @@ class Inspector:
 
     _v = (0.0, 0.0, 0.0)
 
-    # ---- allocation --------------------------------------------------------
+    # allocation 
     @staticmethod
     def _priority(scanning, cost, who):
         return (0 if scanning else 1, cost, who)
@@ -240,7 +240,7 @@ class Inspector:
             self.events.append(f'released {self.segs[self.cur].name} ({why})')
         self.cur, self.scanning, self.path = None, False, []
 
-    # ---- one control step --------------------------------------------------
+    # one control step 
     def step(self, now, pos):
         """Returns the commanded velocity (vx, vy, vz)."""
         p = self.p
@@ -449,7 +449,7 @@ class Inspector:
         if self.home is not None:
             self.path = [(q, self.p.v_transit, self.p.tol_transit, ('transit',)) for q in self._route(pos, self.home)]
 
-    # ---- reporting ---------------------------------------------------------
+    # reporting 
     def progress(self):
         return len(self.done), len(self.segs)
 
